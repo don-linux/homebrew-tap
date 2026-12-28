@@ -1,6 +1,6 @@
 cask "cthulhu-git" do
-  version "0.0.12"
-  sha256 "97a9bcb76e51bbd6fbb794fa4d1dbc5d0329ceb05a6c1b5e11eda3d54ffe31a6"
+  version "0.0.13"
+  sha256 "05c2a01c2d54885d8e717c54789f1a10203962060de488042f7d5a061a935364"
 
   url "https://github.com/don-linux/Cthulhu-Git/releases/download/v#{version}/cthulhu-git-macos.dmg"
   name "Cthulhu Git"
